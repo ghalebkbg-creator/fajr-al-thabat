@@ -1,1 +1,477 @@
-fajr_al_thabat_campaign.html
+
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حملة «فجر الثبات» – مسجد الجرينة – النصر الكبير | حيفا</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            emeraldDeep: '#0f3d2e',
+            goldWarm: '#c89d4c',
+            sandLight: '#f6f2e9',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-sandLight text-slate-900 min-h-screen antialiased selection:bg-goldWarm/30">
+  <!-- شريط علوي ترويسي -->
+  <header class="bg-emeraldDeep text-white border-b-4 border-goldWarm shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-goldWarm/60 text-goldWarm text-xs font-extrabold mb-2">
+          <span>شراكة توثيقية وحملاتية: مجموعة عين زمزم × Gemini</span>
+        </div>
+        <p class="text-emerald-100 text-xs sm:text-sm font-bold tracking-wide mb-1">
+          مبادرة رجال الفجر • مسجد الجرينة – النصر الكبير | حيفا
+        </p>
+        <h1 class="text-2xl sm:text-4xl font-extrabold leading-tight">
+          حملة «فجر الثبات» الشاملة للتداول والمشاركة
+        </h1>
+        <p class="text-emerald-100 text-sm sm:text-base mt-2">
+          استمروا في القدوم مع أبنائكم إلى المسجد — حين تلتقي الأبوة بالإيمان في مواجهة تحديات المجتمع.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+        <a
+          href="https://www.kul-alarab.com/Article/1134498"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center px-4 py-3 rounded-xl bg-goldWarm text-emeraldDeep font-extrabold text-sm hover:bg-amber-300 transition shadow"
+        >
+          فتح التقرير الكامل
+        </a>
+        <button
+          id="openFullPageLinkBtn"
+          type="button"
+          class="inline-flex items-center justify-center px-4 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-emeraldDeep font-extrabold text-sm transition shadow"
+        >
+          رابط يفتح الصفحة برمتها
+        </button>
+        <button
+          id="copyCampaignBtn"
+          type="button"
+          class="inline-flex items-center justify-center px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-goldWarm/60 text-white font-bold text-sm transition"
+        >
+          نسخ رسالة واتساب
+        </button>
+        <button
+          id="shareCampaignBtn"
+          type="button"
+          class="inline-flex items-center justify-center px-4 py-3 rounded-xl bg-emerald-800 hover:bg-emerald-700 border border-goldWarm/40 text-goldWarm font-bold text-sm transition"
+        >
+          مشاركة سريعة
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-8 space-y-8">
+    <!-- صندوق إشعار النسخ (بديل آمن عن alert) -->
+    <div id="statusBox" class="hidden rounded-2xl bg-emeraldDeep text-white px-4 py-3 text-sm font-semibold border border-goldWarm shadow"></div>
+
+    <!-- بطاقة الدعوة التحفيزية والرابط المفتوح -->
+    <section class="bg-white rounded-3xl shadow-md border border-goldWarm/30 p-5 sm:p-8 space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div class="space-y-3 max-w-3xl">
+          <span class="inline-block px-3 py-1 rounded-full bg-emeraldDeep/10 text-emeraldDeep text-xs font-extrabold">
+            دعوة مفتوحة لواتساب والمجموعات العائلية
+          </span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-emeraldDeep">
+            استمروا في القدوم مع أبنائكم إلى المسجد.. ففي الفجر تُبنى القلوب وتُحفظ الأجيال
+          </h2>
+          <p class="text-slate-700 leading-relaxed text-sm sm:text-base" id="whatsappText">
+            🌙 <strong>«فجر الثبات» في حيفا.. نجاحٌ يتجاوز الصلاة إلى بناء جيل</strong> 🌙<br />
+            اقرأ التقرير الكامل عن مبادرة «فجر الثبات» في حيفا، وتعرّف على رسالة الآباء لأبنائهم في رحاب المسجد:<br />
+            <a href="https://www.kul-alarab.com/Article/1134498" target="_blank" rel="noopener noreferrer" class="text-emeraldDeep underline font-bold break-all">
+              https://www.kul-alarab.com/Article/1134498
+            </a><br />
+            «فجر الثبات» في مسجد الجرينة بحيفا: حين تلتقي الأبوة بالإيمان في مواجهة تحديات المجتمع.<br />
+            <strong>استمروا في القدوم مع أبنائكم إلى المسجد</strong> ولو مرةً في الأسبوع، وشاركوا هذه الرسالة والصور لتصل إلى كل بيت في حيفا.
+          </p>
+        </div>
+
+        <div class="bg-sandLight rounded-2xl p-4 sm:p-5 border border-goldWarm/40 lg:w-80 shrink-0 space-y-3">
+          <p class="text-xs font-extrabold text-emeraldDeep uppercase">الرابط المباشر المفتوح + بديل الحفظ</p>
+          <a
+            id="directArticleLink"
+            href="https://www.kul-alarab.com/Article/1134498"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="block p-3 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-bold text-emeraldDeep hover:border-goldWarm break-all transition"
+          >
+            https://www.kul-alarab.com/Article/1134498
+          </a>
+          <div class="grid grid-cols-2 gap-2">
+            <button
+              id="copyLinkBtn"
+              type="button"
+              class="py-2.5 px-3 rounded-xl bg-emeraldDeep text-white font-bold text-xs sm:text-sm hover:bg-emerald-900 transition"
+            >
+              نسخ الرابط
+            </button>
+            <button
+              id="openArchiveModalBtn"
+              type="button"
+              class="py-2.5 px-3 rounded-xl bg-goldWarm text-emeraldDeep font-extrabold text-xs sm:text-sm hover:bg-amber-300 transition"
+            >
+              النص الكامل
+            </button>
+          </div>
+          <p class="text-[11px] text-slate-600 leading-relaxed">
+            إذا تعذّر فتح الرابط في بعض الشبكات أو المتصفحات، افتح «النص الكامل» لقراءة التقرير ونسخه مباشرة دون انقطاع.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- معرض الصور الشامل مع الكتابة التحفيزية (رسوم SVG مدمجة لا تنقطع أثناء التناقل) -->
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-emeraldDeep">
+            لوحات الحملة والصور التوثيقية المدمجة
+          </h2>
+          <p class="text-sm text-slate-600">
+            بطاقات بصرية مدمجة بالكامل داخل الصفحة لتبقى ظاهرة 100% أثناء التناقل اليومي عبر واتساب والمنصات.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- 1. البوستر الرئيسي المدمج -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-goldWarm/40 flex flex-col md:col-span-2 lg:col-span-2">
+          <div class="relative bg-emeraldDeep p-2 sm:p-3">
+            <svg id="posterSvgPrimary" viewBox="0 0 900 540" class="w-full h-72 sm:h-[430px] rounded-2xl shadow-inner" role="img" aria-label="بوستر فجر الثبات في مسجد الجرينة حيفا">
+              <defs>
+                <linearGradient id="bgPoster" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0f3d2e" />
+                  <stop offset="55%" stop-color="#17523e" />
+                  <stop offset="100%" stop-color="#0a291f" />
+                </linearGradient>
+                <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#b98a38" />
+                  <stop offset="50%" stop-color="#f2d28b" />
+                  <stop offset="100%" stop-color="#b98a38" />
+                </linearGradient>
+              </defs>
+              <rect width="900" height="540" fill="url(#bgPoster)" />
+              <rect x="18" y="18" width="864" height="504" rx="22" fill="none" stroke="url(#goldGrad)" stroke-width="4" />
+              <path d="M230 522 L230 230 Q450 40 670 230 L670 522" fill="#f6f2e9" fill-opacity="0.08" stroke="url(#goldGrad)" stroke-width="2.5" />
+              <text x="450" y="92" text-anchor="middle" fill="url(#goldGrad)" font-size="62" font-weight="800" font-family="Cairo, sans-serif">فَجْرُ الثَّبَات</text>
+              <text x="450" y="134" text-anchor="middle" fill="#f6f2e9" font-size="23" font-weight="700" font-family="Cairo, sans-serif">مبادرة رجال الفجر • مسجد الجرينة – النصر الكبير | حيفا</text>
+              <g transform="translate(110, 215)">
+                <rect x="0" y="0" width="680" height="175" rx="18" fill="#082118" fill-opacity="0.72" stroke="#c89d4c" stroke-opacity="0.55" />
+                <text x="340" y="42" text-anchor="middle" fill="#f2d28b" font-size="22" font-weight="700" font-family="Cairo, sans-serif">«هنا يتحول الأب والابن إلى عابدَين.. وتصبحان سواسية في رحاب الرحمن»</text>
+                <text x="340" y="76" text-anchor="middle" fill="#d1fae5" font-size="18" font-family="Cairo, sans-serif">استمروا في القدوم مع أبنائكم إلى المسجد — صفوفٌ تجمع الأجيال على الذكر والسكينة</text>
+                <g transform="translate(145, 102)">
+                  <circle cx="35" cy="18" r="14" fill="#c89d4c" />
+                  <path d="M12 62 Q35 36 58 62 Z" fill="#f6f2e9" />
+                  <circle cx="82" cy="25" r="10" fill="#f2d28b" />
+                  <path d="M65 62 Q82 42 99 62 Z" fill="#d1fae5" />
+                  <text x="235" y="44" fill="#f6f2e9" font-size="20" font-weight="700" font-family="Cairo, sans-serif">القدوة في الفجر.. أمانٌ لبيتٍ كامل</text>
+                </g>
+              </g>
+              <rect x="65" y="420" width="770" height="68" rx="16" fill="#c89d4c" />
+              <text x="450" y="463" text-anchor="middle" fill="#0f3d2e" font-size="25" font-weight="800" font-family="Cairo, sans-serif">استمروا في القدوم مع أبنائكم إلى المسجد • ﴿إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا﴾</text>
+            </svg>
+            <span class="absolute top-5 right-5 px-3 py-1 rounded-full bg-goldWarm text-emeraldDeep text-xs font-extrabold shadow">
+              البوستر الرئيسي • عين زمزم × Gemini
+            </span>
+          </div>
+          <div class="p-5 sm:p-6 space-y-2 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-emeraldDeep">
+                بطاقة «فجر الثبات» الجاهزة للتداول اليومي
+              </h3>
+              <p class="text-sm text-slate-700 mt-1 leading-relaxed">
+                استمروا في القدوم مع أبنائكم إلى المسجد؛ فحضوركم في مسجد الجرينة – النصر الكبير يرسّخ مخافة الله ويحمي الأبناء من تحديات الواقع.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-4 mt-3">
+              <a href="https://www.kul-alarab.com/Article/1134498" target="_blank" rel="noopener noreferrer" class="text-sm font-extrabold text-emeraldDeep hover:text-goldWarm transition">
+                اقرأ التقرير الكامل ←
+              </a>
+              <button type="button" data-open-archive class="text-sm font-bold text-amber-700 underline">
+                قراءة النص دون إنترنت
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. تغطية موقع كل العرب -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200 flex flex-col">
+          <div class="bg-emeraldDeep p-3">
+            <img
+              src="1000183386_2.jpg"
+              alt="تغطية موقع كل العرب لمبادرة فجر الثبات"
+              onerror="this.classList.add('hidden'); this.nextElementSibling?.classList.remove('hidden');"
+              class="w-full h-52 object-cover rounded-2xl"
+            />
+            <svg viewBox="0 0 480 280" class="hidden w-full h-52 rounded-2xl" role="img" aria-label="تغطية كل العرب">
+              <defs>
+                <linearGradient id="kulGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0f3d2e" />
+                  <stop offset="100%" stop-color="#1f634c" />
+                </linearGradient>
+              </defs>
+              <rect width="480" height="280" fill="url(#kulGrad)" />
+              <rect x="16" y="16" width="448" height="248" rx="14" fill="none" stroke="#c89d4c" stroke-width="2" />
+              <path d="M90 175 L90 110 Q135 72 180 110 L180 175 Z" fill="#f6f2e9" fill-opacity="0.14" stroke="#f2d28b" />
+              <circle cx="135" cy="128" r="14" fill="#f2d28b" />
+              <path d="M114 175 Q135 148 156 175 Z" fill="#ffffff" />
+              <text x="315" y="76" text-anchor="middle" fill="#f2d28b" font-size="30" font-weight="800" font-family="Cairo, sans-serif">كل العرب</text>
+              <text x="315" y="118" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700" font-family="Cairo, sans-serif">«فجر الثبات» في الجرينة</text>
+              <text x="315" y="152" text-anchor="middle" fill="#d1fae5" font-size="15" font-family="Cairo, sans-serif">عين زمزم × Gemini</text>
+              <rect x="44" y="200" width="392" height="42" rx="10" fill="#c89d4c" />
+              <text x="240" y="227" text-anchor="middle" fill="#0f3d2e" font-size="17" font-weight="800" font-family="Cairo, sans-serif">استمروا في القدوم مع أبنائكم إلى المسجد</text>
+            </svg>
+          </div>
+          <div class="p-5 space-y-2 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-extrabold text-goldWarm">تغطية إعلامية • كل العرب</span>
+              <h3 class="text-base font-extrabold text-emeraldDeep mt-1">
+                حين تلتقي الأبوة بالإيمان في مواجهة تحديات المجتمع
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                استمروا في القدوم مع أبنائكم إلى المسجد لتبقى حيفا نموذجاً للتكافل والتربية.
+              </p>
+            </div>
+            <a href="https://www.kul-alarab.com/Article/1134498" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-emeraldDeep/10 text-xs font-extrabold text-emeraldDeep hover:bg-emeraldDeep hover:text-white transition mt-3">
+              <span>فتح رابط كل العرب</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 3. تغطية موقع بكرا -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200 flex flex-col">
+          <div class="bg-slate-900 p-3">
+            <img
+              src="1000183395.jpg"
+              alt="تغطية موقع بكرا لمبادرة فجر الثبات"
+              onerror="this.classList.add('hidden'); this.nextElementSibling?.classList.remove('hidden');"
+              class="w-full h-52 object-cover rounded-2xl"
+            />
+            <svg viewBox="0 0 480 280" class="hidden w-full h-52 rounded-2xl" role="img" aria-label="تغطية بكرا">
+              <rect width="480" height="280" fill="#7f1d1d" />
+              <rect x="16" y="16" width="448" height="248" rx="14" fill="none" stroke="#fecaca" stroke-width="2" />
+              <g fill="#fecaca" fill-opacity="0.9">
+                <circle cx="95" cy="138" r="10" /><circle cx="135" cy="138" r="10" /><circle cx="175" cy="138" r="10" />
+                <path d="M80 174 Q95 152 110 174 Z" /><path d="M120 174 Q135 152 150 174 Z" /><path d="M160 174 Q175 152 190 174 Z" />
+              </g>
+              <text x="325" y="82" text-anchor="middle" fill="#ffffff" font-size="32" font-weight="800" font-family="Cairo, sans-serif">بُكرا • حيفا</text>
+              <text x="325" y="124" text-anchor="middle" fill="#fef2f2" font-size="18" font-weight="700" font-family="Cairo, sans-serif">صفوف متراصة تجمع الأجيال</text>
+              <text x="325" y="158" text-anchor="middle" fill="#fee2e2" font-size="15" font-family="Cairo, sans-serif">عين زمزم × Gemini</text>
+              <rect x="44" y="200" width="392" height="42" rx="10" fill="#f6f2e9" />
+              <text x="240" y="227" text-anchor="middle" fill="#7f1d1d" font-size="17" font-weight="800" font-family="Cairo, sans-serif">استمروا في القدوم مع أبنائكم إلى المسجد</text>
+            </svg>
+          </div>
+          <div class="p-5 space-y-2 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-extrabold text-rose-700">تغطية إعلامية • بكرا</span>
+              <h3 class="text-base font-extrabold text-emeraldDeep mt-1">
+                صفوف متراصة تجمع الآباء والأبناء
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                استمروا في القدوم مع أبنائكم إلى المسجد؛ فحضوركم يثبّت الخطى ويحيي الروح.
+              </p>
+            </div>
+            <a href="https://www.bokra.net/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-rose-50 text-xs font-extrabold text-rose-800 hover:bg-rose-800 hover:text-white transition mt-3">
+              <span>فتح رابط موقع بكرا</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 4. تغطية كنوز نت -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200 flex flex-col">
+          <div class="bg-emerald-950 p-3">
+            <img
+              src="1000183421.jpg"
+              alt="تغطية موقع كنوز نت لمبادرة فجر الثبات"
+              onerror="this.classList.add('hidden'); this.nextElementSibling?.classList.remove('hidden');"
+              class="w-full h-52 object-cover rounded-2xl"
+            />
+            <svg viewBox="0 0 480 280" class="hidden w-full h-52 rounded-2xl" role="img" aria-label="تغطية كنوز نت">
+              <rect width="480" height="280" fill="#064e3b" />
+              <rect x="16" y="16" width="448" height="248" rx="14" fill="none" stroke="#a7f3d0" stroke-width="2" />
+              <polygon points="120,96 146,136 120,176 94,136" fill="none" stroke="#a7f3d0" stroke-width="3" />
+              <circle cx="120" cy="136" r="12" fill="#a7f3d0" />
+              <text x="315" y="82" text-anchor="middle" fill="#a7f3d0" font-size="30" font-weight="800" font-family="Cairo, sans-serif">كنوز نت</text>
+              <text x="315" y="124" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700" font-family="Cairo, sans-serif">صدى إيماني وتربوي واسع</text>
+              <text x="315" y="158" text-anchor="middle" fill="#d1fae5" font-size="15" font-family="Cairo, sans-serif">عين زمزم × Gemini</text>
+              <rect x="44" y="200" width="392" height="42" rx="10" fill="#a7f3d0" />
+              <text x="240" y="227" text-anchor="middle" fill="#064e3b" font-size="17" font-weight="800" font-family="Cairo, sans-serif">استمروا في القدوم مع أبنائكم إلى المسجد</text>
+            </svg>
+          </div>
+          <div class="p-5 space-y-2 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-extrabold text-emeraldDeep">تغطية إعلامية • كنوز نت</span>
+              <h3 class="text-base font-extrabold text-emeraldDeep mt-1">
+                صدى محلي واسع في حيفا
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                استمروا في القدوم مع أبنائكم إلى المسجد؛ فكل خطوة في الفجر نورٌ في الدرب.
+              </p>
+            </div>
+            <a href="https://www.kul-alarab.com/Article/1134498" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-emerald-50 text-xs font-extrabold text-emerald-900 hover:bg-emerald-900 hover:text-white transition mt-3">
+              <span>فتح رابط تغطية كنوز نت</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 5. تغطية حيفانت -->
+        <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200 flex flex-col">
+          <div class="bg-blue-950 p-3">
+            <img
+              src="1000183422.jpg"
+              alt="تغطية حيفانت لمبادرة فجر الثبات"
+              onerror="this.classList.add('hidden'); this.nextElementSibling?.classList.remove('hidden');"
+              class="w-full h-52 object-cover rounded-2xl"
+            />
+            <svg viewBox="0 0 480 280" class="hidden w-full h-52 rounded-2xl" role="img" aria-label="تغطية حيفانت">
+              <rect width="480" height="280" fill="#1e3a8a" />
+              <rect x="16" y="16" width="448" height="248" rx="14" fill="none" stroke="#bfdbfe" stroke-width="2" />
+              <circle cx="120" cy="136" r="38" fill="#ffffff" fill-opacity="0.12" stroke="#bfdbfe" stroke-width="2.5" />
+              <text x="120" y="145" text-anchor="middle" fill="#bfdbfe" font-size="22" font-weight="800" font-family="Cairo, sans-serif">حيفا</text>
+              <text x="315" y="82" text-anchor="middle" fill="#bfdbfe" font-size="28" font-weight="800" font-family="Cairo, sans-serif">Haifanet</text>
+              <text x="315" y="124" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700" font-family="Cairo, sans-serif">تفاعل الأسر والضيافة</text>
+              <text x="315" y="158" text-anchor="middle" fill="#dbeafe" font-size="15" font-family="Cairo, sans-serif">عين زمزم × Gemini</text>
+              <rect x="44" y="200" width="392" height="42" rx="10" fill="#bfdbfe" />
+              <text x="240" y="227" text-anchor="middle" fill="#1e3a8a" font-size="17" font-weight="800" font-family="Cairo, sans-serif">استمروا في القدوم مع أبنائكم إلى المسجد</text>
+            </svg>
+          </div>
+          <div class="p-5 space-y-2 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-extrabold text-blue-700">تغطية إعلامية • حيفانت</span>
+              <h3 class="text-base font-extrabold text-emeraldDeep mt-1">
+                تفاعل الأسر والألفة بعد الصلاة
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                استمروا في القدوم مع أبنائكم إلى المسجد لتزدهر المحبة والصحبة الطيبة.
+              </p>
+            </div>
+            <a href="https://www.kul-alarab.com/Article/1134498" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-blue-50 text-xs font-extrabold text-blue-900 hover:bg-blue-900 hover:text-white transition mt-3">
+              <span>فتح رابط تغطية حيفانت</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- نافذة النص الكامل للتقرير -->
+  <div id="archiveModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm p-4 flex items-center justify-center">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[85vh] flex flex-col overflow-hidden border-2 border-goldWarm shadow-2xl">
+      <div class="bg-emeraldDeep text-white px-5 py-4 flex items-center justify-between gap-3">
+        <div>
+          <h3 class="text-base sm:text-lg font-extrabold text-goldWarm">النص الكامل لتقرير «فجر الثبات» – حيفا</h3>
+          <p class="text-xs text-emerald-100">شراكة مجموعة عين زمزم × Gemini • متاح للقراءة والنسخ دون انقطاع</p>
+        </div>
+        <button id="closeArchiveModalBtn" type="button" class="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-extrabold">
+          إغلاق
+        </button>
+      </div>
+      <div class="p-5 sm:p-6 overflow-y-auto space-y-4 text-sm leading-relaxed text-slate-800">
+        <p class="font-extrabold text-emeraldDeep text-base">«فجر الثبات» في مسجد الجرينة بحيفا: حين تلتقي الأبوة بالإيمان في مواجهة تحديات المجتمع</p>
+        <p>شارك العشرات من أهالي مدينة حيفا، برفقة أبنائهم وبناتهم، في إحياء مبادرة «رجال الفجر» في مسجد الجرينة – النصر الكبير، وذلك استكمالاً للمبادرة الجزائرية التي انطلقت وتحولت إلى ظاهرة إيمانية واجتماعية عالمية، مع ضيافة أشرف عليها الشاب عزمي سليمان (أبو إلياس).</p>
+        <p><strong>الشيخ رشاد أبو الهيجاء:</strong> «دعوتنا لصلاة الفجر موجهة للصغار والكبار... ﴿إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا﴾».</p>
+        <p><strong>خالد بشتاوي:</strong> «المسجد هو الرباط الذي يجمع الأسرة والأصدقاء ليتحوّلوا إلى إخوة في الله».</p>
+        <p><strong>لجنة مسجد الجرينة – النصر الكبير:</strong> استمرارية «رجال الفجر»، وتكثيف الدروس، وترميم قاعة «بيت الأجر»، وبدء التجهيزات المبكرة لشهر رمضان لدعم العائلات المستورة.</p>
+        <p><strong>راجي حسين:</strong> «نبارك هذا العمل وهذا اليوم الذي جمع الآباء والأبناء والأمهات والبنات في صلاة فجر موحدة».</p>
+        <p><strong>المحامي هيثم الباش:</strong> «أهمية أن يصطحب كل أبٍ ابنه إلى صلاة الفجر خصوصاً لتأسيسه على الدين».</p>
+        <p><strong>جاسر بشية:</strong> «هذه المبادرة طيبة ولا بد من الاستمرار بمبادرات من هذا القبيل».</p>
+        <p><strong>عامر محمود:</strong> «إن هذا اليوم مميز وخاص، وهو مشروع هام يُضاف إلى رصيد القائمين على لجنة مسجد الجرينة – النصر الكبير».</p>
+        <p><strong>الأستاذ يوسف غوشة:</strong> «هنا يتحول الأب والابن إلى عابدَين وتسقط الأقنعة، لتصبح أنت وابنك سواسية في عمل مشترك».</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-emeraldDeep text-emerald-100 mt-12 py-6 px-4 text-center text-xs sm:text-sm space-y-1">
+    <div class="font-extrabold text-goldWarm">شراكة توثيقية وحملاتية: مجموعة عين زمزم × Gemini</div>
+    <div>استمروا في القدوم مع أبنائكم إلى المسجد • مسجد الجرينة – النصر الكبير | حيفا</div>
+  </footer>
+
+  <script>
+    function showStatus(msg) {
+      const box = document.getElementById('statusBox');
+      if (!box) return;
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      setTimeout(() => box.classList.add('hidden'), 4500);
+    }
+
+    function copyTextFallback(text, label) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showStatus('تم نسخ ' + label + ' بنجاح.');
+      } catch (err) {
+        showStatus('تعذر النسخ التلقائي؛ يرجى النسخ يدوياً.');
+      }
+    }
+
+    document.getElementById('copyCampaignBtn')?.addEventListener('click', () => {
+      const plainMessage = [
+        '🌙 «فجر الثبات» في حيفا.. نجاحٌ يتجاوز الصلاة إلى بناء جيل 🌙',
+        'اقرأ التقرير الكامل عن مبادرة «فجر الثبات» في حيفا:',
+        'https://www.kul-alarab.com/Article/1134498',
+        'استمروا في القدوم مع أبنائكم إلى المسجد ولو مرةً في الأسبوع!'
+      ].join('\n');
+      copyTextFallback(plainMessage, 'رسالة الحملة الكاملة');
+    });
+
+    document.getElementById('copyLinkBtn')?.addEventListener('click', () => {
+      copyTextFallback('https://www.kul-alarab.com/Article/1134498', 'الرابط المباشر');
+    });
+
+    document.getElementById('shareCampaignBtn')?.addEventListener('click', async () => {
+      const shareData = {
+        title: 'فجر الثبات – مسجد الجرينة حيفا',
+        text: 'استمروا في القدوم مع أبنائكم إلى المسجد — اقرأ التقرير الكامل عن مبادرة «فجر الثبات» في حيفا:',
+        url: window.location.href
+      };
+      try {
+        if (navigator.share) {
+          await navigator.share(shareData);
+          return;
+        }
+      } catch (e) {}
+      copyTextFallback(shareData.text + '\n' + shareData.url, 'رسالة المشاركة');
+    });
+
+    const archiveModal = document.getElementById('archiveModal');
+    document.getElementById('openArchiveModalBtn')?.addEventListener('click', () => archiveModal?.classList.remove('hidden'));
+    document.querySelectorAll('[data-open-archive]').forEach((btn) => {
+      btn.addEventListener('click', () => archiveModal?.classList.remove('hidden'));
+    });
+    document.getElementById('closeArchiveModalBtn')?.addEventListener('click', () => archiveModal?.classList.add('hidden'));
+    archiveModal?.addEventListener('click', (e) => {
+      if (e.target === archiveModal) archiveModal.classList.add('hidden');
+    });
+  </script>
+</body>
+</html>
