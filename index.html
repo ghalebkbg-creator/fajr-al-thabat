@@ -4,257 +4,298 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>حملة «فجر الثبات» – مسجد الجرينة – النصر الكبير | حيفا</title>
+  <title>حملة «فجر الثبات» | مجموعة عين زمزم — مسجد الجرينة - النصر الكبير | حيفا</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Cairo', 'Inter', 'sans-serif'],
+            sans: ['Cairo', 'sans-serif'],
+            serif: ['Amiri', 'serif'],
           },
           colors: {
-            emeraldDeep: '#0f3d2e',
-            goldWarm: '#c89d4c',
-            sandLight: '#f6f2e9',
-          },
-        },
-      },
+            emeraldDeep: '#0B3B2E',
+            emeraldDark: '#07271E',
+            goldAccent: '#D4AF37',
+            goldLight: '#F3E5AB',
+            creamBg: '#F9F6EE',
+          }
+        }
+      }
     };
   </script>
+  <style>
+    body {
+      background-color: #F9F6EE;
+      color: #1F2937;
+      scroll-behavior: smooth;
+    }
+    .hero-pattern {
+      background-color: #0B3B2E;
+      background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .gold-border {
+      border: 1px solid rgba(212, 175, 55, 0.45);
+    }
+    .quran-text {
+      font-family: 'Amiri', serif;
+      line-height: 2;
+    }
+  </style>
 </head>
-<body class="bg-sandLight text-slate-900 min-h-screen antialiased selection:bg-goldWarm/30">
-  <header class="bg-emeraldDeep text-white border-b-4 border-goldWarm shadow-lg">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-      <div>
-        <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-goldWarm/60 text-goldWarm text-xs font-extrabold mb-2">
-          <span>شراكة توثيقية وحملاتية: مجموعة عين زمزم × Gemini</span>
-        </div>
-        <p class="text-emerald-100 text-xs sm:text-sm font-bold tracking-wide mb-1">
-          مبادرة رجال الفجر – رجال الثبات • مسجد الجرينة – النصر الكبير | حيفا
-        </p>
-        <h1 class="text-2xl sm:text-4xl font-extrabold leading-tight">
-          حملة «فجر الثبات» — نجاح الحملة ودعوة العالم للمشاركة
-        </h1>
-        <p class="text-emerald-100 text-sm sm:text-base mt-2">
-          أرجو منكم مشاركة حملتنا «رجال الفجر – رجال الثبات» إلى كل شخص تعرفونه؛ مشاركتكم مهمة ولكم الأجر والثواب الكامل.
-        </p>
+<body class="font-sans antialiased">
+
+  <!-- الشريط العلوي / الترحيبي -->
+  <header class="hero-pattern text-white border-b-4 border-goldAccent">
+    <div class="max-w-5xl mx-auto px-4 py-12 md:py-16 text-center">
+      <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-emeraldDark/80 gold-border text-goldLight text-xs md:text-sm font-semibold mb-6">
+        <span>✨ مبادرة: <strong class="text-goldAccent">مجموعة عين زمزم</strong></span>
+        <span>•</span>
+        <span>🌍 دعوة محلية وعالمية</span>
+        <span>•</span>
+        <span>رجال الفجر – رجال الثبات</span>
       </div>
-      <div class="flex flex-wrap items-center gap-2 sm:gap-3">
-        <a
-          href="https://www.kul-alarab.com/Article/1134498"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center justify-center px-4 py-3 rounded-xl bg-goldWarm text-emeraldDeep font-extrabold text-sm hover:bg-amber-300 transition shadow"
-        >
-          فتح التقرير الكامل
-        </a>
-        <button
-          id="copyCampaignBtn"
-          type="button"
-          class="inline-flex items-center justify-center px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-goldWarm/60 text-white font-bold text-sm transition"
-        >
-          نسخ الدعوة والرابط
+
+      <h1 class="text-3xl md:text-5xl font-black leading-tight mb-4 text-white">
+        حملة <span class="text-goldAccent">«فجر الثبات»</span><br />
+        <span class="text-xl md:text-3xl font-bold text-goldLight block mt-2">
+          أنقذوا أولادكم.. وليعمروا مساجد الله
+        </span>
+      </h1>
+
+      <p class="max-w-3xl mx-auto text-base md:text-lg text-gray-100 leading-relaxed mb-8">
+        تطلق <strong class="text-goldAccent">مجموعة عين زمزم</strong> من رحاب <strong class="text-goldLight">مسجد الجرينة – النصر الكبير | حيفا</strong> إلى كل بيت وأب وأم ومسجد في العالم،
+        دعوةً صادقة لإحياء <strong>صلاة الفجر وكافة الصلوات وصلاة الجمعة</strong>، وبناء جيلٍ ثابت يعرف طريقه في رحاب الرحمن.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <button id="copyInviteBtn" onclick="copyInvitation()" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-goldAccent text-emeraldDark font-extrabold text-base hover:bg-yellow-400 transition shadow-lg">
+          📲 نسخ الدعوة والرابط للنشر
         </button>
+        <a href="#call-to-action" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-emeraldDark/70 gold-border text-goldLight font-bold text-base hover:bg-emeraldDark transition">
+          اقرأ رسالة الحملة كاملة
+        </a>
       </div>
+      <p id="copyFeedback" class="text-sm text-goldLight mt-3 h-5 font-semibold"></p>
     </div>
   </header>
 
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-8 space-y-8">
-    <div id="statusBox" class="hidden rounded-2xl bg-emeraldDeep text-white px-4 py-3 text-sm font-semibold border border-goldWarm shadow"></div>
+  <main class="max-w-5xl mx-auto px-4 py-10 space-y-12">
 
-    <!-- البوستران المرئيان -->
-    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-      <!-- بوستر 1 -->
-      <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-goldWarm/40 flex flex-col">
-        <div class="bg-emeraldDeep p-2.5">
-          <img
-            data-candidates="1000183814.jpg,IMG-20261220-WA0005(1).jpg,IMG-20261220-WA0005.jpg,poster1.jpg"
-            alt="بوستر فجر الثبات الرئيسي - مسجد الجرينة حيفا"
-            class="smart-img w-full h-80 object-cover rounded-2xl"
-          />
-          <svg data-fallback viewBox="0 0 700 520" class="hidden w-full h-80 rounded-2xl" role="img" aria-label="بوستر فجر الثبات الأول">
-            <rect width="700" height="520" fill="#0f3d2e" />
-            <rect x="16" y="16" width="668" height="488" rx="20" fill="none" stroke="#c89d4c" stroke-width="3.5" />
-            <text x="350" y="92" text-anchor="middle" fill="#f2d28b" font-size="52" font-weight="800" font-family="Cairo, sans-serif">فَجْرُ الثَّبَات</text>
-            <text x="350" y="138" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700" font-family="Cairo, sans-serif">مسجد الجرينة – النصر الكبير | حيفا</text>
-            <rect x="44" y="170" width="612" height="185" rx="14" fill="#082118" stroke="#c89d4c" />
-            <text x="350" y="255" text-anchor="middle" fill="#f2d28b" font-size="22" font-weight="700" font-family="Cairo, sans-serif">«هنا يتحول الأب والابن إلى عابدَين في رحاب الرحمن»</text>
-            <rect x="44" y="380" width="612" height="100" rx="14" fill="#f6f2e9" />
-            <text x="350" y="438" text-anchor="middle" fill="#0f3d2e" font-size="21" font-weight="800" font-family="Cairo, sans-serif">﴿وَقُرْآنَ الْفَجْرِ إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا﴾</text>
-          </svg>
-        </div>
-        <div class="p-5 space-y-1">
-          <span class="text-xs font-extrabold text-goldWarm">البوستر 1</span>
-          <h2 class="text-base font-extrabold text-emeraldDeep">فجر الثبات – مسجد الجرينة (حيفا)</h2>
-        </div>
-      </article>
+    <!-- قسم فضل النشر والأجر العظيم -->
+    <section class="bg-white rounded-3xl shadow-md p-6 md:p-10 gold-border">
+      <div class="text-center mb-8">
+        <span class="inline-block px-3 py-1 rounded-full bg-emeraldDeep/10 text-emeraldDeep text-sm font-bold mb-2">
+          الدال على الخير كفاعله
+        </span>
+        <h2 class="text-2xl md:text-3xl font-black text-emeraldDeep">
+          انشر هذه الحملة.. ولك الأجر والثواب العظيم
+        </h2>
+      </div>
 
-      <!-- بوستر 2: لوحة المواقع -->
-      <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-goldWarm/40 flex flex-col">
-        <div class="bg-emeraldDeep p-2.5">
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 rounded-2xl bg-[#082118] p-2.5 border border-goldWarm/60">
-            <div class="rounded-xl overflow-hidden bg-emerald-950 border border-goldWarm/40 flex flex-col justify-between h-64 p-2 text-center">
-              <img data-candidates="1000183747.jpg,panet.jpg" alt="بانيت" class="smart-img w-full h-52 object-cover rounded-lg" />
-              <div data-fallback class="hidden w-full h-52 bg-emerald-900 text-goldWarm flex items-center justify-center text-sm font-extrabold rounded-lg">PANET</div>
-              <span class="text-xs font-extrabold text-goldWarm">بانيت</span>
-            </div>
-            <div class="rounded-xl overflow-hidden bg-emerald-950 border border-goldWarm/40 flex flex-col justify-between h-64 p-2 text-center">
-              <img data-candidates="1000183386.jpg,kul.jpg" alt="كل العرب" class="smart-img w-full h-52 object-cover rounded-lg" />
-              <div data-fallback class="hidden w-full h-52 bg-emerald-900 text-goldWarm flex items-center justify-center text-sm font-extrabold rounded-lg">كل العرب</div>
-              <span class="text-xs font-extrabold text-goldWarm">كل العرب</span>
-            </div>
-            <div class="rounded-xl overflow-hidden bg-emerald-950 border border-goldWarm/40 flex flex-col justify-between h-64 p-2 text-center">
-              <img data-candidates="1000183395.jpg,bukra.jpg" alt="بكرا" class="smart-img w-full h-52 object-cover rounded-lg" />
-              <div data-fallback class="hidden w-full h-52 bg-emerald-900 text-goldWarm flex items-center justify-center text-sm font-extrabold rounded-lg">بُكرا</div>
-              <span class="text-xs font-extrabold text-goldWarm">بكرا</span>
-            </div>
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- الآية الكريمة -->
+        <div class="bg-creamBg rounded-2xl p-6 border-r-4 border-goldAccent">
+          <h3 class="text-sm font-bold text-emeraldDeep mb-3">قال الله تعالى:</h3>
+          <p class="quran-text text-xl md:text-2xl text-emeraldDark font-bold mb-3">
+            ﴿وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ﴾
+          </p>
+          <p class="text-xs text-gray-600 font-semibold">سورة المائدة — آية 2</p>
+        </div>
+
+        <!-- الحديث الشريف -->
+        <div class="bg-creamBg rounded-2xl p-6 border-r-4 border-emeraldDeep">
+          <h3 class="text-sm font-bold text-emeraldDeep mb-3">قال رسول الله ﷺ:</h3>
+          <p class="quran-text text-xl md:text-2xl text-emeraldDark font-bold mb-3">
+            «مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ»
+          </p>
+          <p class="text-xs text-gray-600 font-semibold">رواه مسلم</p>
+        </div>
+      </div>
+
+      <p class="mt-6 text-center text-gray-700 leading-relaxed font-medium">
+        بمجرد مشاركتك لهذه الحملة التي تقودها <strong>مجموعة عين زمزم</strong> في مجموعاتك ومع أهلك وأصدقائك حول العالم، قد تكون سبباً في هداية شاب، أو عودة أبٍ وابنه إلى صفوف الفجر، فينالك من الأجر مثل أجورهم إلى يوم القيامة.
+      </p>
+    </section>
+
+    <!-- رسالة الحملة: حماية الأبناء من الواقع الصعب -->
+    <section id="call-to-action" class="bg-emeraldDeep text-white rounded-3xl shadow-xl p-6 md:p-10 relative overflow-hidden">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl md:text-4xl font-black text-goldAccent mb-3">
+            لماذا هذه الحملة؟ ولماذا الآن؟
+          </h2>
+          <p class="text-goldLight text-base md:text-lg font-semibold">
+            رسالة مجموعة عين زمزم إلى كل أبٍ وأمٍ ومربٍّ في حيفا وكل مكان في العالم
+          </p>
+        </div>
+
+        <div class="space-y-5 text-base md:text-lg leading-loose text-gray-100">
+          <div class="bg-emeraldDark/60 rounded-2xl p-5 gold-border">
+            <h3 class="text-goldAccent font-extrabold text-xl mb-2">🛡️ لكي يميّز ابنك الحلال من الحرام</h3>
+            <p>
+              المسجد ليس مجرد مكان للصلاة فحسب، بل هو المدرسة التي تُغرس فيها الفطرة السليمة، والأخلاق القويمة، والبصيرة التي تمكّن ابنك من التمييز بوضوح بين <strong>الحلال والحرام</strong>، وبين الصحبة الصالحة وطرق الضياع.
+            </p>
+          </div>
+
+          <div class="bg-emeraldDark/60 rounded-2xl p-5 gold-border">
+            <h3 class="text-goldAccent font-extrabold text-xl mb-2">⚠️ لكي لا يبقى أولادكم في أماكن غير آمنة</h3>
+            <p>
+              في ظل <strong>العنف المستشري</strong>، و<strong>الانهيار المجتمعي</strong>، وتفشّي <strong>آفة الكحول والمخدرات</strong> التي تفتك بشبابنا، لم يعد السكوت خياراً. الشارع والبيئات غير الآمنة تنتظر أبناءنا إن لم نأخذ بأيديهم نحو بيوت الله.
+            </p>
+          </div>
+
+          <div class="bg-emeraldDark/60 rounded-2xl p-5 gold-border">
+            <h3 class="text-goldAccent font-extrabold text-xl mb-2">🕌 أنقذوا أولادكم.. وليكونوا في حماية الله</h3>
+            <p>
+              من صلى الفجر في جماعة فهو <strong>في ذمة الله</strong> وحمايته. اصطحبوا أبناءكم إلى <strong>صلاة الفجر وكافة الصلوات وصلاة الجمعة</strong>، ليعمروا مساجد الله، وتنعم قلوبهم بالسكينة، وتحاط بيوتكم بالبركة والأمان.
+            </p>
           </div>
         </div>
-        <div class="p-5 space-y-1">
-          <span class="text-xs font-extrabold text-emeraldDeep">البوستر 2</span>
-          <h2 class="text-base font-extrabold text-emeraldDeep">تغطيات المواقع الإعلامية للحملة</h2>
+
+        <blockquote class="mt-8 text-center border-t border-goldAccent/30 pt-6">
+          <p class="quran-text text-2xl md:text-3xl text-goldLight font-bold">
+            «هنا يتحول الأب والابن إلى عابِدَين.. وتصبحان سواسية في رحاب الرحمن»
+          </p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- آية عمارة المساجد + دعوة الصلوات -->
+    <section class="bg-white rounded-3xl shadow-md p-6 md:p-10 text-center gold-border">
+      <p class="quran-text text-2xl md:text-3xl text-emeraldDeep font-bold mb-4">
+        ﴿إِنَّمَا يَعْمُرُ مَسَاجِدَ اللَّهِ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَأَقَامَ الصَّلَاةَ﴾
+      </p>
+      <p class="text-xs text-gray-500 font-semibold mb-6">سورة التوبة — آية 18</p>
+
+      <div class="grid sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+        <div class="p-4 rounded-2xl bg-creamBg border border-goldAccent/30">
+          <div class="text-2xl mb-1">🌅</div>
+          <h3 class="font-extrabold text-emeraldDeep">صلاة الفجر</h3>
+          <p class="text-sm text-gray-600">بداية اليوم في ذمة الله وحمايته</p>
         </div>
-      </article>
+        <div class="p-4 rounded-2xl bg-creamBg border border-goldAccent/30">
+          <div class="text-2xl mb-1">🕌</div>
+          <h3 class="font-extrabold text-emeraldDeep">كافة الصلوات</h3>
+          <p class="text-sm text-gray-600">حصنٌ يومي للأبناء من الانحراف</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-creamBg border border-goldAccent/30">
+          <div class="text-2xl mb-1">🤲</div>
+          <h3 class="font-extrabold text-emeraldDeep">صلاة الجمعة</h3>
+          <p class="text-sm text-gray-600">اجتماع القلوب وتعزيز الانتماء</p>
+        </div>
+      </div>
     </section>
 
-    <!-- معرض الصور المرفوعة تلقائياً من المستودع -->
-    <section class="bg-white rounded-3xl border border-goldWarm/40 shadow-md p-5 sm:p-6 space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <h2 class="text-lg sm:text-xl font-extrabold text-emeraldDeep">
-          صور الحملة المرفوعة في المستودع (تحديث تلقائي)
+    <!-- معرض الصور التلقائي من مستودع GitHub -->
+    <section id="gallery-section" class="space-y-6">
+      <div class="text-center">
+        <h2 class="text-2xl md:text-3xl font-black text-emeraldDeep mb-2">
+          توثيق الحملة وبوستراتها
         </h2>
-        <span id="repoPhotosCount" class="text-xs font-bold text-slate-500">جاري الفحص...</span>
+        <p class="text-gray-600 text-sm md:text-base">
+          تُعرض الصور والبوسترات المرفوعة في مستودع الحملة تلقائياً هنا
+        </p>
       </div>
-      <div id="repoPhotosGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3"></div>
+
+      <div id="gallery-loading" class="text-center text-emeraldDeep font-semibold py-6">
+        جاري تحميل صور الحملة...
+      </div>
+
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-6"></div>
     </section>
 
-    <!-- الرابط والدعوة -->
-    <section class="bg-white rounded-3xl border-2 border-goldWarm shadow-md p-5 sm:p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-      <div class="space-y-1.5">
-        <p class="text-sm sm:text-base font-extrabold text-emeraldDeep">
-          رابط الحملة للمشاركة مع الأهل والمساجد:
+    <!-- زر مشاركة سفلي -->
+    <section class="bg-goldAccent/20 border-2 border-goldAccent rounded-3xl p-6 md:p-8 text-center">
+      <h2 class="text-xl md:text-2xl font-black text-emeraldDark mb-3">
+        كن شريكاً في الأجر.. شارك الحملة الآن
+      </h2>
+      <p class="text-gray-800 max-w-2xl mx-auto mb-5 leading-relaxed">
+        أرسل هذه الصفحة إلى كل أب، كل أم، كل شاب، وكل مسجد تعرفه في مدينتك وفي العالم.
+      </p>
+  <footer class="bg-emeraldDark text-gray-300 text-center py-8 px-4 mt-10 border-t-2 border-goldAccent">
+    <div class="max-w-3xl mx-auto space-y-2">
+      <p class="font-extrabold text-goldAccent text-base md:text-lg">
+        مجموعة عين زمزم
+      </p>
+      <p class="text-sm text-gray-200 leading-relaxed">
+        مجموعة شبابية دعوية انطلقت بهدف التوعية وإيصال تعاليم محمد ﷺ لكل فرد نحو حياة أفضل وأطيب.
+      </p>
+      <div class="pt-3 mt-3 border-t border-goldAccent/20 space-y-1">
+        <p class="text-sm text-goldLight font-semibold">
+          مسجد الجرينة – النصر الكبير | حيفا
         </p>
-        <a
-          href="https://ghalebkbg-creator.github.io/fajr-al-thabat/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-block text-sm sm:text-base font-extrabold text-emeraldDeep underline break-all"
-        >
-          https://ghalebkbg-creator.github.io/fajr-al-thabat/
-        </a>
+        <p class="text-xs text-gray-400">
+          حملة «فجر الثبات» — دعوة محلية وعالمية لعمارة مساجد الله وحماية الأجيال
+        </p>
       </div>
-      <button
-        type="button"
-        onclick="copyText('https://ghalebkbg-creator.github.io/fajr-al-thabat/', 'رابط الحملة')"
-        class="px-4 py-2.5 rounded-xl bg-emeraldDeep text-white text-xs sm:text-sm font-extrabold hover:bg-emerald-900 transition shrink-0"
-      >
-        نسخ الرابط
-      </button>
-    </section>
-  </main>
+    </div>
+  </footer>
 
   <script>
-    const fullShareText = [
-      '🌙 «فجر الثبات» في حيفا – مسجد الجرينة – النصر الكبير 🌙',
-      'شراكة: مجموعة عين زمزم × Gemini',
-      'https://ghalebkbg-creator.github.io/fajr-al-thabat/'
-    ].join('\n');
+    const CAMPAIGN_URL = 'https://ghalebkbg-creator.github.io/fajr-al-thabat/';
+    const REPO_API = 'https://api.github.com/repos/ghalebkbg-creator/fajr-al-thabat/contents';
 
-    function showStatus(msg) {
-      const box = document.getElementById('statusBox');
-      if (!box) return;
-      box.textContent = msg;
-      box.classList.remove('hidden');
-      setTimeout(() => box.classList.add('hidden'), 4000);
+    function copyInvitation() {
+      const text = `🌍 دعوة محلية وعالمية — حملة «فجر الثبات»
+القائمة على المبادرة: مجموعة عين زمزم (مسجد الجرينة – النصر الكبير | حيفا)
+
+أنقذوا أولادكم.. وليعمروا مساجد الله ويكونوا في حمايته!
+في ظل العنف المستشري والانهيار المجتمعي وآفة الكحول والمخدرات، لا تتركوا أولادكم في أماكن غير آمنة. خذوهم إلى صلاة الفجر وكافة الصلوات وصلاة الجمعة ليميّزوا الحلال من الحرام.
+
+﴿وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ﴾
+قال رسول الله ﷺ: «مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ»
+
+انشر هذه الحملة ولك الأجر والثواب العظيم:
+${CAMPAIGN_URL}`;
+
+      navigator.clipboard.writeText(text).then(() => {
+        const fb = document.getElementById('copyFeedback');
+        if (fb) fb.textContent = '✅ تم نسخ الدعوة والرابط بنجاح! يمكنك لصقها ونشرها الآن.';
+      }).catch(() => {
+        prompt('انسخ الدعوة والرابط:', text);
+      });
     }
 
-    function copyText(text, label) {
+    async function loadRepoImages() {
+      const grid = document.getElementById('gallery-grid');
+      const loading = document.getElementById('gallery-loading');
       try {
-        const ta = document.createElement('textarea');
-        ta.value = text;
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-        showStatus('تم نسخ ' + label + ' بنجاح.');
-      } catch (e) {
-        showStatus('تعذر النسخ التلقائي.');
-      }
-    }
+        const res = await fetch(REPO_API);
+        if (!res.ok) throw new Error('API error');
+        const files = await res.json();
+        const imageRegex = /\.(jpe?g|png|webp|gif)$/i;
+        const images = files.filter(f => f.type === 'file' && imageRegex.test(f.name));
 
-    document.getElementById('copyCampaignBtn')?.addEventListener('click', () => copyText(fullShareText, 'الدعوة والرابط'));
-
-    document.querySelectorAll('img.smart-img').forEach((img) => {
-      const candidates = (img.getAttribute('data-candidates') || '').split(',').map((s) => s.trim()).filter(Boolean);
-      let idx = 0;
-      const fallback = img.parentElement?.querySelector('[data-fallback]');
-
-      function tryNext() {
-        if (idx >= candidates.length) {
-          img.classList.add('hidden');
-          if (fallback) fallback.classList.remove('hidden');
-          return;
-        }
-        img.src = candidates[idx++];
-      }
-
-      img.addEventListener('error', tryNext);
-      tryNext();
-    });
-
-    // جلب كل الصور المرفوعة في جذر المستودع تلقائياً عبر GitHub API
-    (async function loadRepoImages() {
-      const grid = document.getElementById('repoPhotosGrid');
-      const countEl = document.getElementById('repoPhotosCount');
-      if (!grid) return;
-
-      const apiUrl = 'https://api.github.com/repos/ghalebkbg-creator/fajr-al-thabat/contents/';
-      const imageExt = /\.(jpe?g|png|webp|gif)$/i;
-
-      try {
-        const res = await fetch(apiUrl, { cache: 'no-store' });
-        if (!res.ok) throw new Error('API status ' + res.status);
-        const items = await res.json();
-        const images = (Array.isArray(items) ? items : []).filter((f) => f.type === 'file' && imageExt.test(f.name));
-
-        if (countEl) countEl.textContent = images.length + ' صورة';
+        loading.style.display = 'none';
 
         if (!images.length) {
-          grid.innerHTML = '<p class="col-span-full text-sm text-slate-600">لا توجد صور مرفوعة بعد في المستودع.</p>';
+          document.getElementById('gallery-section').style.display = 'none';
           return;
         }
 
-        // ربط الصور المرفوعة تلقائياً بالبوستر الأول والثاني إذا لم تكن محمّلة
-        const smartImgs = Array.from(document.querySelectorAll('img.smart-img'));
-        smartImgs.forEach((img, i) => {
-          if ((img.naturalWidth === 0 || img.classList.contains('hidden')) && images[i]) {
-            img.src = images[i].download_url || images[i].name;
-            img.classList.remove('hidden');
-            const fb = img.parentElement?.querySelector('[data-fallback]');
-            if (fb) fb.classList.add('hidden');
-          }
-        });
-
-        grid.innerHTML = images.map((img) => {
-          const src = img.download_url || img.name;
-          return `
-            <figure class="rounded-2xl overflow-hidden border border-goldWarm/40 bg-sandLight flex flex-col">
-              <img src="${src}" alt="${img.name}" loading="lazy" class="w-full h-40 object-cover" />
-              <figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-emeraldDeep truncate" title="${img.name}">${img.name}</figcaption>
-            </figure>
+        images.forEach((img, idx) => {
+          const card = document.createElement('div');
+          card.className = 'bg-white rounded-2xl overflow-hidden shadow-md gold-border flex flex-col';
+          card.innerHTML = `
+            <a href="${img.download_url}" target="_blank" rel="noopener noreferrer" class="block bg-creamBg">
+              <img src="${img.download_url}" alt="صورة من حملة فجر الثبات ${idx + 1}" class="w-full h-auto object-contain max-h-[520px] mx-auto" loading="lazy" />
+            </a>
           `;
-        }).join('');
+          grid.appendChild(card);
+        });
       } catch (e) {
-        if (countEl) countEl.textContent = 'تعذر الجلب التلقائي';
-        grid.innerHTML = '<p class="col-span-full text-sm text-slate-600">أعد تحميل الصفحة بعد دقيقة لتحديث قائمة الصور.</p>';
+        loading.style.display = 'none';
+        document.getElementById('gallery-section').style.display = 'none';
       }
-    })();
+    }
+
+    loadRepoImages();
   </script>
 </body>
 </html>
