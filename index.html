@@ -121,6 +121,17 @@
       </article>
     </section>
 
+    <!-- معرض الصور المرفوعة تلقائياً من المستودع -->
+    <section class="bg-white rounded-3xl border border-goldWarm/40 shadow-md p-5 sm:p-6 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-lg sm:text-xl font-extrabold text-emeraldDeep">
+          صور الحملة المرفوعة في المستودع (تحديث تلقائي)
+        </h2>
+        <span id="repoPhotosCount" class="text-xs font-bold text-slate-500">جاري الفحص...</span>
+      </div>
+      <div id="repoPhotosGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3"></div>
+    </section>
+
     <!-- الرابط والدعوة -->
     <section class="bg-white rounded-3xl border-2 border-goldWarm shadow-md p-5 sm:p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
       <div class="space-y-1.5">
@@ -196,6 +207,54 @@
       img.addEventListener('error', tryNext);
       tryNext();
     });
+
+    // جلب كل الصور المرفوعة في جذر المستودع تلقائياً عبر GitHub API
+    (async function loadRepoImages() {
+      const grid = document.getElementById('repoPhotosGrid');
+      const countEl = document.getElementById('repoPhotosCount');
+      if (!grid) return;
+
+      const apiUrl = 'https://api.github.com/repos/ghalebkbg-creator/fajr-al-thabat/contents/';
+      const imageExt = /\.(jpe?g|png|webp|gif)$/i;
+
+      try {
+        const res = await fetch(apiUrl, { cache: 'no-store' });
+        if (!res.ok) throw new Error('API status ' + res.status);
+        const items = await res.json();
+        const images = (Array.isArray(items) ? items : []).filter((f) => f.type === 'file' && imageExt.test(f.name));
+
+        if (countEl) countEl.textContent = images.length + ' صورة';
+
+        if (!images.length) {
+          grid.innerHTML = '<p class="col-span-full text-sm text-slate-600">لا توجد صور مرفوعة بعد في المستودع.</p>';
+          return;
+        }
+
+        // ربط الصور المرفوعة تلقائياً بالبوستر الأول والثاني إذا لم تكن محمّلة
+        const smartImgs = Array.from(document.querySelectorAll('img.smart-img'));
+        smartImgs.forEach((img, i) => {
+          if ((img.naturalWidth === 0 || img.classList.contains('hidden')) && images[i]) {
+            img.src = images[i].download_url || images[i].name;
+            img.classList.remove('hidden');
+            const fb = img.parentElement?.querySelector('[data-fallback]');
+            if (fb) fb.classList.add('hidden');
+          }
+        });
+
+        grid.innerHTML = images.map((img) => {
+          const src = img.download_url || img.name;
+          return `
+            <figure class="rounded-2xl overflow-hidden border border-goldWarm/40 bg-sandLight flex flex-col">
+              <img src="${src}" alt="${img.name}" loading="lazy" class="w-full h-40 object-cover" />
+              <figcaption class="px-2.5 py-1.5 text-[11px] font-bold text-emeraldDeep truncate" title="${img.name}">${img.name}</figcaption>
+            </figure>
+          `;
+        }).join('');
+      } catch (e) {
+        if (countEl) countEl.textContent = 'تعذر الجلب التلقائي';
+        grid.innerHTML = '<p class="col-span-full text-sm text-slate-600">أعد تحميل الصفحة بعد دقيقة لتحديث قائمة الصور.</p>';
+      }
+    })();
   </script>
 </body>
 </html>
