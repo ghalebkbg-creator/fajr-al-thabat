@@ -59,13 +59,6 @@
         >
           نسخ الدعوة والرابط
         </button>
-        <button
-          id="shareCampaignBtn"
-          type="button"
-          class="inline-flex items-center justify-center px-4 py-3 rounded-xl bg-emerald-800 hover:bg-emerald-700 border border-goldWarm/40 text-goldWarm font-extrabold text-sm transition"
-        >
-          مشاركة سريعة
-        </button>
       </div>
     </div>
   </header>
@@ -73,151 +66,90 @@
   <main class="max-w-6xl mx-auto px-4 sm:px-6 py-8 space-y-8">
     <div id="statusBox" class="hidden rounded-2xl bg-emeraldDeep text-white px-4 py-3 text-sm font-semibold border border-goldWarm shadow"></div>
 
-    <!-- الآية والحديث -->
-    <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
-      <div class="rounded-3xl bg-white border border-goldWarm/40 p-5 shadow-sm space-y-1">
-        <p class="text-xs font-extrabold text-emeraldDeep">آية كريمة</p>
-        <p class="text-base sm:text-lg font-extrabold text-slate-900">
-          ﴿أَقِمِ الصَّلَاةَ لِدُلُوكِ الشَّمْسِ إِلَىٰ غَسَقِ اللَّيْلِ وَقُرْآنَ الْفَجْرِ ۖ إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا﴾
-        </p>
-        <p class="text-xs text-slate-600">[الإسراء: 78]</p>
-      </div>
-      <div class="rounded-3xl bg-emeraldDeep text-white border border-goldWarm p-5 shadow-sm space-y-1">
-        <p class="text-xs font-extrabold text-goldWarm">حديث شريف</p>
-        <p class="text-base sm:text-lg font-bold">
-          «مَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَهُوَ فِي ذِمَّةِ اللَّهِ»
-        </p>
-        <p class="text-xs text-emerald-100">رواه مسلم</p>
-      </div>
-    </section>
-
     <!-- البوستران المرئيان -->
-    <section class="space-y-5">
-      <div>
-        <h2 class="text-xl sm:text-2xl font-extrabold text-emeraldDeep">
-          بوسترا الحملة المرئيان
-        </h2>
-        <p class="text-sm text-slate-600">
-          البوستر الأول بروح الصورة الرئيسية، والبوستر الثاني يجمع لقطات المواقع الإعلامية في لوحة واحدة.
-        </p>
-      </div>
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <!-- بوستر 1 -->
+      <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-goldWarm/40 flex flex-col">
+        <div class="bg-emeraldDeep p-2.5">
+          <img
+            data-candidates="1000183814.jpg,IMG-20261220-WA0005(1).jpg,IMG-20261220-WA0005.jpg,poster1.jpg"
+            alt="بوستر فجر الثبات الرئيسي - مسجد الجرينة حيفا"
+            class="smart-img w-full h-80 object-cover rounded-2xl"
+          />
+          <svg data-fallback viewBox="0 0 700 520" class="hidden w-full h-80 rounded-2xl" role="img" aria-label="بوستر فجر الثبات الأول">
+            <rect width="700" height="520" fill="#0f3d2e" />
+            <rect x="16" y="16" width="668" height="488" rx="20" fill="none" stroke="#c89d4c" stroke-width="3.5" />
+            <text x="350" y="92" text-anchor="middle" fill="#f2d28b" font-size="52" font-weight="800" font-family="Cairo, sans-serif">فَجْرُ الثَّبَات</text>
+            <text x="350" y="138" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700" font-family="Cairo, sans-serif">مسجد الجرينة – النصر الكبير | حيفا</text>
+            <rect x="44" y="170" width="612" height="185" rx="14" fill="#082118" stroke="#c89d4c" />
+            <text x="350" y="255" text-anchor="middle" fill="#f2d28b" font-size="22" font-weight="700" font-family="Cairo, sans-serif">«هنا يتحول الأب والابن إلى عابدَين في رحاب الرحمن»</text>
+            <rect x="44" y="380" width="612" height="100" rx="14" fill="#f6f2e9" />
+            <text x="350" y="438" text-anchor="middle" fill="#0f3d2e" font-size="21" font-weight="800" font-family="Cairo, sans-serif">﴿وَقُرْآنَ الْفَجْرِ إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا﴾</text>
+          </svg>
+        </div>
+        <div class="p-5 space-y-1">
+          <span class="text-xs font-extrabold text-goldWarm">البوستر 1</span>
+          <h2 class="text-base font-extrabold text-emeraldDeep">فجر الثبات – مسجد الجرينة (حيفا)</h2>
+        </div>
+      </article>
 
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <!-- بوستر 1 -->
-        <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-goldWarm/40 flex flex-col">
-          <div class="bg-emeraldDeep p-2.5">
-            <img
-              src="1000183549.jpg"
-              alt="بوستر فجر الثبات الرئيسي - مسجد الجرينة حيفا"
-              onerror="this.classList.add('hidden'); this.nextElementSibling?.classList.remove('hidden');"
-              class="w-full h-80 object-cover rounded-2xl"
-            />
-            <svg viewBox="0 0 700 520" class="hidden w-full h-80 rounded-2xl" role="img" aria-label="بوستر فجر الثبات الأول">
-              <defs>
-                <linearGradient id="p1Bg" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#0f3d2e" />
-                  <stop offset="100%" stop-color="#17523e" />
-                </linearGradient>
-              </defs>
-              <rect width="700" height="520" fill="url(#p1Bg)" />
-              <rect x="16" y="16" width="668" height="488" rx="20" fill="none" stroke="#c89d4c" stroke-width="3.5" />
-              <text x="350" y="88" text-anchor="middle" fill="#f2d28b" font-size="52" font-weight="800" font-family="Cairo, sans-serif">فَجْرُ الثَّبَات</text>
-              <text x="350" y="132" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700" font-family="Cairo, sans-serif">مبادرة رجال الفجر في مسجد الجرينة – النصر الكبير | حيفا</text>
-              <rect x="44" y="162" width="612" height="190" rx="14" fill="#082118" stroke="#c89d4c" />
-              <text x="350" y="246" text-anchor="middle" fill="#f2d28b" font-size="22" font-weight="700" font-family="Cairo, sans-serif">«هنا يتحول الأب والابن إلى عابدَين.. وتصبحان سواسية في رحاب الرحمن»</text>
-              <text x="350" y="294" text-anchor="middle" fill="#d1fae5" font-size="18" font-family="Cairo, sans-serif">من كلمات أهالي حيفا في المبادرة</text>
-              <rect x="44" y="376" width="612" height="106" rx="14" fill="#f6f2e9" />
-              <text x="350" y="422" text-anchor="middle" fill="#0f3d2e" font-size="20" font-weight="800" font-family="Cairo, sans-serif">مبادرة اجتماعية تربوية لربط الأجيال وتأسيس الأبناء</text>
-              <text x="350" y="458" text-anchor="middle" fill="#0f3d2e" font-size="20" font-weight="700" font-family="Cairo, sans-serif">﴿وَقُرْآنَ الْفَجْرِ إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا﴾</text>
-            </svg>
-          </div>
-          <div class="p-5 space-y-1">
-            <span class="text-xs font-extrabold text-goldWarm">البوستر 1</span>
-            <h3 class="text-base font-extrabold text-emeraldDeep">فجر الثبات – مسجد الجرينة (حيفا)</h3>
-          </div>
-        </article>
-
-        <!-- بوستر 2: مجمّع المواقع -->
-        <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-goldWarm/40 flex flex-col">
-          <div class="bg-emeraldDeep p-2.5">
-            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 rounded-2xl bg-[#082118] p-2.5 border border-goldWarm/60">
-              <div class="rounded-xl overflow-hidden bg-white border border-slate-200 flex flex-col">
-                <img src="1000183747_2.jpg" alt="بانيت" onerror="this.classList.add('hidden');" class="w-full h-28 object-cover" />
-                <span class="py-1 text-center text-[11px] font-extrabold text-emeraldDeep bg-sandLight">بانيت</span>
-              </div>
-              <div class="rounded-xl overflow-hidden bg-white border border-slate-200 flex flex-col">
-                <img src="1000183386_2.jpg" alt="كل العرب" onerror="this.classList.add('hidden');" class="w-full h-28 object-cover" />
-                <span class="py-1 text-center text-[11px] font-extrabold text-emeraldDeep bg-sandLight">كل العرب</span>
-              </div>
-              <div class="rounded-xl overflow-hidden bg-white border border-slate-200 flex flex-col">
-                <img src="1000183395_2.jpg" alt="بكرا" onerror="this.classList.add('hidden');" class="w-full h-28 object-cover" />
-                <span class="py-1 text-center text-[11px] font-extrabold text-emeraldDeep bg-sandLight">بكرا</span>
-              </div>
-              <div class="rounded-xl overflow-hidden bg-white border border-slate-200 flex flex-col">
-                <img src="1000183421_2.jpg" alt="كنوز نت" onerror="this.classList.add('hidden');" class="w-full h-28 object-cover" />
-                <span class="py-1 text-center text-[11px] font-extrabold text-emeraldDeep bg-sandLight">كنوز نت</span>
-              </div>
-              <div class="rounded-xl overflow-hidden bg-white border border-slate-200 flex flex-col sm:col-span-2">
-                <img src="1000183736_2.jpg" alt="بقجة" onerror="this.classList.add('hidden');" class="w-full h-28 object-cover" />
-                <span class="py-1 text-center text-[11px] font-extrabold text-emeraldDeep bg-sandLight">بقجة</span>
-              </div>
+      <!-- بوستر 2: لوحة المواقع -->
+      <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-goldWarm/40 flex flex-col">
+        <div class="bg-emeraldDeep p-2.5">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 rounded-2xl bg-[#082118] p-2.5 border border-goldWarm/60">
+            <div class="rounded-xl overflow-hidden bg-emerald-950 border border-goldWarm/40 flex flex-col justify-between h-64 p-2 text-center">
+              <img data-candidates="1000183747.jpg,panet.jpg" alt="بانيت" class="smart-img w-full h-52 object-cover rounded-lg" />
+              <div data-fallback class="hidden w-full h-52 bg-emerald-900 text-goldWarm flex items-center justify-center text-sm font-extrabold rounded-lg">PANET</div>
+              <span class="text-xs font-extrabold text-goldWarm">بانيت</span>
+            </div>
+            <div class="rounded-xl overflow-hidden bg-emerald-950 border border-goldWarm/40 flex flex-col justify-between h-64 p-2 text-center">
+              <img data-candidates="1000183386.jpg,kul.jpg" alt="كل العرب" class="smart-img w-full h-52 object-cover rounded-lg" />
+              <div data-fallback class="hidden w-full h-52 bg-emerald-900 text-goldWarm flex items-center justify-center text-sm font-extrabold rounded-lg">كل العرب</div>
+              <span class="text-xs font-extrabold text-goldWarm">كل العرب</span>
+            </div>
+            <div class="rounded-xl overflow-hidden bg-emerald-950 border border-goldWarm/40 flex flex-col justify-between h-64 p-2 text-center">
+              <img data-candidates="1000183395.jpg,bukra.jpg" alt="بكرا" class="smart-img w-full h-52 object-cover rounded-lg" />
+              <div data-fallback class="hidden w-full h-52 bg-emerald-900 text-goldWarm flex items-center justify-center text-sm font-extrabold rounded-lg">بُكرا</div>
+              <span class="text-xs font-extrabold text-goldWarm">بكرا</span>
             </div>
           </div>
-          <div class="p-5 space-y-1">
-            <span class="text-xs font-extrabold text-emeraldDeep">البوستر 2</span>
-            <h3 class="text-base font-extrabold text-emeraldDeep">تغطيات المواقع الإعلامية للحملة</h3>
-          </div>
-        </article>
-      </div>
+        </div>
+        <div class="p-5 space-y-1">
+          <span class="text-xs font-extrabold text-emeraldDeep">البوستر 2</span>
+          <h2 class="text-base font-extrabold text-emeraldDeep">تغطيات المواقع الإعلامية للحملة</h2>
+        </div>
+      </article>
+    </section>
 
-      <!-- الرابط والدعوة للأفراد مباشرة تحت البوسترين -->
-      <div class="bg-white rounded-3xl border-2 border-goldWarm shadow-md p-5 sm:p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-        <div class="space-y-1.5">
-          <p class="text-sm sm:text-base font-extrabold text-emeraldDeep">
-            أرجو منكم مشاركة حملتنا «رجال الفجر – رجال الثبات» إلى كل شخص تعرفونه (أهالي حيفا والمنطقة وفي كل المساجد في البلاد والعالم)؛ مشاركتكم مهمة ولكم الأجر والثواب الكامل:
-          </p>
-          <a
-            href="https://ghalebkbg-creator.github.io/fajr-al-thabat/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-block text-sm sm:text-base font-extrabold text-emeraldDeep underline break-all"
-          >
-            https://ghalebkbg-creator.github.io/fajr-al-thabat/
-          </a>
-        </div>
-        <div class="flex flex-wrap gap-2 shrink-0">
-          <button
-            type="button"
-            onclick="copyText('https://ghalebkbg-creator.github.io/fajr-al-thabat/', 'رابط الحملة')"
-            class="px-4 py-2.5 rounded-xl bg-emeraldDeep text-white text-xs sm:text-sm font-extrabold hover:bg-emerald-900 transition"
-          >
-            نسخ الرابط
-          </button>
-          <button
-            type="button"
-            onclick="copyText(fullShareText, 'الدعوة والرابط')"
-            class="px-4 py-2.5 rounded-xl bg-goldWarm text-emeraldDeep text-xs sm:text-sm font-extrabold hover:bg-amber-300 transition"
-          >
-            نسخ الدعوة والرابط
-          </button>
-        </div>
+    <!-- الرابط والدعوة -->
+    <section class="bg-white rounded-3xl border-2 border-goldWarm shadow-md p-5 sm:p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div class="space-y-1.5">
+        <p class="text-sm sm:text-base font-extrabold text-emeraldDeep">
+          رابط الحملة للمشاركة مع الأهل والمساجد:
+        </p>
+        <a
+          href="https://ghalebkbg-creator.github.io/fajr-al-thabat/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-block text-sm sm:text-base font-extrabold text-emeraldDeep underline break-all"
+        >
+          https://ghalebkbg-creator.github.io/fajr-al-thabat/
+        </a>
       </div>
+      <button
+        type="button"
+        onclick="copyText('https://ghalebkbg-creator.github.io/fajr-al-thabat/', 'رابط الحملة')"
+        class="px-4 py-2.5 rounded-xl bg-emeraldDeep text-white text-xs sm:text-sm font-extrabold hover:bg-emerald-900 transition shrink-0"
+      >
+        نسخ الرابط
+      </button>
     </section>
   </main>
-
-  <footer class="bg-emeraldDeep text-emerald-100 mt-12 py-6 px-4 text-center text-xs sm:text-sm space-y-1">
-    <div class="font-extrabold text-goldWarm">شراكة توثيقية وحملاتية: مجموعة عين زمزم × Gemini</div>
-    <div>أرجو منكم مشاركة حملتنا «رجال الفجر – رجال الثبات» إلى كل شخص تعرفونه • حيفا وكل المساجد</div>
-  </footer>
 
   <script>
     const fullShareText = [
       '🌙 «فجر الثبات» في حيفا – مسجد الجرينة – النصر الكبير 🌙',
       'شراكة: مجموعة عين زمزم × Gemini',
-      '﴿أَقِمِ الصَّلَاةَ لِدُلُوكِ الشَّمْسِ إِلَىٰ غَسَقِ اللَّيْلِ وَقُرْآنَ الْفَجْرِ ۖ إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا﴾',
-      'قال ﷺ: «مَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَهُوَ فِي ذِمَّةِ اللَّهِ» (رواه مسلم).',
-      'أرجو منكم مشاركة حملتنا «رجال الفجر – رجال الثبات» إلى كل شخص تعرفونه؛ مشاركتكم مهمة ولكم الأجر والثواب الكامل.',
-      'مشاركتكم لأهالي حيفا والمنطقة وفي كل المساجد في البلاد والعالم تصنع الفرق.',
       'https://ghalebkbg-creator.github.io/fajr-al-thabat/'
     ].join('\n');
 
@@ -226,7 +158,7 @@
       if (!box) return;
       box.textContent = msg;
       box.classList.remove('hidden');
-      setTimeout(() => box.classList.add('hidden'), 4500);
+      setTimeout(() => box.classList.add('hidden'), 4000);
     }
 
     function copyText(text, label) {
@@ -246,18 +178,23 @@
     }
 
     document.getElementById('copyCampaignBtn')?.addEventListener('click', () => copyText(fullShareText, 'الدعوة والرابط'));
-    document.getElementById('shareCampaignBtn')?.addEventListener('click', async () => {
-      if (navigator.share) {
-        try {
-          await navigator.share({
-            title: 'حملة فجر الثبات – عين زمزم × Gemini',
-            text: fullShareText,
-            url: 'https://ghalebkbg-creator.github.io/fajr-al-thabat/'
-          });
+
+    document.querySelectorAll('img.smart-img').forEach((img) => {
+      const candidates = (img.getAttribute('data-candidates') || '').split(',').map((s) => s.trim()).filter(Boolean);
+      let idx = 0;
+      const fallback = img.parentElement?.querySelector('[data-fallback]');
+
+      function tryNext() {
+        if (idx >= candidates.length) {
+          img.classList.add('hidden');
+          if (fallback) fallback.classList.remove('hidden');
           return;
-        } catch (e) {}
+        }
+        img.src = candidates[idx++];
       }
-      copyText(fullShareText, 'رسالة المشاركة');
+
+      img.addEventListener('error', tryNext);
+      tryNext();
     });
   </script>
 </body>
